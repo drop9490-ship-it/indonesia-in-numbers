@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — Indonesia in Numbers</title>
+<meta name="description" content="Indonesia's economy: $1.45 trillion GDP growing 5.1%, $282.9 billion of exports, a $41.1 billion trade surplus, and 1.9% inflation.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Indonesia <span>in Numbers</span></a>
+    <span class="tagline">The country's statistics, in one place</span>
+    <nav class="main" aria-label="Sections">
+      <a href="index.html">Overview</a>
+      <a href="economy.html" aria-current="page">Economy</a>
+      <a href="people.html">People</a>
+      <a href="regions.html">Regions</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>The economy</h1>
+    <p class="lede">Southeast Asia's largest economy: US$1.45 trillion in 2025, growing
+    5.1% — and a trading nation, with goods trade worth about 43% of GDP.</p>
+    <p class="updated">Figures read <b>28 November 2026</b> · Sources: World Bank, BPS, WTO, IMF</p>
+  </div>
+
+  <div class="grid">
+    <div class="card accent">
+      <div class="label">GDP</div>
+      <div class="value">$1.45<small> tn</small></div>
+      <div class="sub">2025 · 17th in the world</div>
+    </div>
+    <div class="card">
+      <div class="label">Real GDP growth</div>
+      <div class="value">5.1<small>%</small></div>
+      <div class="sub">2025 · 5.0% in 2024</div>
+    </div>
+    <div class="card">
+      <div class="label">GDP per capita</div>
+      <div class="value">$5,060</div>
+      <div class="sub">2025 · $15,091 at PPP</div>
+    </div>
+    <div class="card">
+      <div class="label">Inflation (CPI)</div>
+      <div class="value">1.9<small>%</small></div>
+      <div class="sub">2025 · IMF / World Bank</div>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>Growth, trade &amp; structure</h2>
+    <p class="intro">Switch between the three views. Each chart is drawn from the
+    figures in the dossier — nothing is decorative.</p>
+    <div class="tabs" role="tablist">
+      <button type="button" data-tab="tab-growth" aria-selected="true">Growth 2016–2025</button>
+      <button type="button" data-tab="tab-trade" aria-selected="false">Trade 2021–2025</button>
+      <button type="button" data-tab="tab-structure" aria-selected="false">Structure</button>
+    </div>
+
+    <div class="tabpanel" id="tab-growth">
+      <div class="panel">
+        <h3>Real GDP growth, % per year</h3>
+        <p class="note">World Bank, World Development Indicators.</p>
+        <div class="chart" data-bars='[{"label":"2016","value":5.0,"label2":"5.0%"},{"label":"2017","value":5.1,"label2":"5.1%"},{"label":"2018","value":5.2,"label2":"5.2%"},{"label":"2019","value":5.0,"label2":"5.0%"},{"label":"2020","value":-2.1,"label2":"−2.1%"},{"label":"2021","value":3.7,"label2":"3.7%"},{"label":"2022","value":5.3,"label2":"5.3%"},{"label":"2023","value":5.0,"label2":"5.0%"},{"label":"2024","value":5.0,"label2":"5.0%"},{"label":"2025","value":5.1,"label2":"5.1%"}]' data-highlight-last="1"></div>
+        <table class="data" style="margin-top:14px">
+          <thead><tr><th>Year</th><th class="num">GDP (US$ bn)</th><th class="num">Growth</th></tr></thead>
+          <tbody>
+            <tr><td>2016</td><td class="num">931.9</td><td class="num">5.0%</td></tr>
+            <tr><td>2017</td><td class="num">1,015.6</td><td class="num">5.1%</td></tr>
+            <tr><td>2018</td><td class="num">1,042.3</td><td class="num">5.2%</td></tr>
+            <tr><td>2019</td><td class="num">1,119.1</td><td class="num">5.0%</td></tr>
+            <tr><td>2020</td><td class="num">1,059.1</td><td class="num">−2.1%</td></tr>
+            <tr><td>2021</td><td class="num">1,186.5</td><td class="num">3.7%</td></tr>
+            <tr><td>2022</td><td class="num">1,319.1</td><td class="num">5.3%</td></tr>
+            <tr><td>2023</td><td class="num">1,371.2</td><td class="num">5.0%</td></tr>
+            <tr><td>2024</td><td class="num">1,396.3</td><td class="num">5.0%</td></tr>
+            <tr class="hl"><td>2025</td><td class="num">1,445.6</td><td class="num">5.1%</td></tr>
+          </tbody>
+        </table>
+        <p class="src">GDP in current US$ — World Bank WDI. The economy grew by more than
+        half in nominal dollars in a decade, from $931.9bn (2016) to $1,445.6bn (2025).</p>
+      </div>
+    </div>
+
+    <div class="tabpanel" id="tab-trade" hidden>
+      <div class="panel">
+        <h3>Exports vs imports of goods, US$ billion</h3>
+        <p class="note">WTO / BPS. Exports have beaten imports every year shown — the
+        surplus is the green gap between the bars.</p>
+        <div class="chart" data-groups='{"labels":["2021","2022","2023","2024","2025"],"series":[{"name":"Exports","values":[231.5,292.0,258.9,264.7,282.9]},{"name":"Imports","values":[196.2,237.4,221.9,233.7,241.9]}]}'></div>
+        <p class="legend"><span><i style="background:#0d5c46"></i>Exports</span><span><i style="background:#c77414"></i>Imports</span></p>
+        <table class="data" style="margin-top:14px">
+          <thead><tr><th>Year</th><th class="num">Exports (US$ bn)</th><th class="num">Imports (US$ bn)</th><th class="num">Surplus (US$ bn)</th></tr></thead>
+          <tbody>
+            <tr><td>2021</td><td class="num">231.5</td><td class="num">196.2</td><td class="num">43.8</td></tr>
+            <tr><td>2022</td><td class="num">292.0</td><td class="num">237.4</td><td class="num">62.7</td></tr>
+            <tr><td>2023</td><td class="num">258.9</td><td class="num">221.9</td><td class="num">46.3</td></tr>
+            <tr><td>2024</td><td class="num">264.7</td><td class="num">233.7</td><td class="num">39.8</td></tr>
+            <tr class="hl"><td>2025</td><td class="num">282.9</td><td class="num">241.9</td><td class="num">41.1</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Goods trade — WTO (BPS preliminary release for 2025: exports
+        $282.91bn, imports $241.86bn). Services add $42.5bn of exports and
+        $63.0bn of imports in 2025.</p>
+      </div>
+    </div>
+
+    <div class="tabpanel" id="tab-structure" hidden>
+      <div class="panel">
+        <h3>What the economy is made of</h3>
+        <p class="note">GDP by sector — the latest year the CIA World Factbook publishes
+        for this split is 2017, and the page says so.</p>
+        <div class="chart" data-hbars='[{"label":"Services","value":45.4,"show":"45.4%"},{"label":"Industry","value":41.0,"show":"41.0%"},{"label":"Agriculture","value":13.7,"show":"13.7%"}]'></div>
+        <ul class="kv" style="margin-top:14px">
+          <li><span>Main industries</span><b>palm oil, coal, petroleum &amp; gas, textiles, automotive, footwear, mining</b></li>
+          <li><span>Currency</span><b>Rupiah (IDR, Rp)</b></li>
+          <li><span>Trade organisations</span><b>APEC, WTO, G-20, BRICS, RCEP, ASEAN</b></li>
+          <li><span>Current account balance</span><b>−0.1% of GDP (2025)</b></li>
+        </ul>
+        <p class="src">Sector shares: CIA World Factbook, 2017 est. Industries and
+        memberships: Wikipedia, “Economy of Indonesia”. Current account:
+        IMF via World Bank WDI, 2025.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Trade in 2025</h2>
+    <p class="intro">A record export year — and the 68th monthly trade surplus in a row
+    in December 2025, a run going back to May 2020.</p>
+    <div class="grid three">
+      <div class="card"><div class="label">Exports</div><div class="value">$282.9<small> bn</small></div><div class="sub">+6.15% on 2024 · non-oil &amp; gas $269.8bn</div></div>
+      <div class="card"><div class="label">Imports</div><div class="value">$241.9<small> bn</small></div><div class="sub">+2.83% on 2024</div></div>
+      <div class="card"><div class="label">Surplus</div><div class="value">$41.1<small> bn</small></div><div class="sub">of which non-oil &amp; gas +$60.8bn, oil &amp; gas −$19.7bn</div></div>
+    </div>
+    <div class="panel">
+      <h3>What Indonesia sells, and to whom</h3>
+      <p class="note">Shares of total goods exports, 2025 (UN Comtrade); destinations,
+      January–October 2025 (BPS).</p>
+      <ul class="kv">
+        <li><span>Coal</span><b>8.7% of exports</b></li>
+        <li><span>Palm oil</span><b>8.7% of exports</b></li>
+        <li><span>Ferro-alloys</span><b>5.9% of exports</b></li>
+        <li><span>Nickel mattes</span><b>3.0% of exports</b></li>
+        <li><span>China — biggest buyer</span><b>23.5% · US$52.45bn</b></li>
+        <li><span>United States</span><b>11.5% · US$25.56bn</b></li>
+        <li><span>India</span><b>6.9% · US$15.32bn</b></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    Indonesia in Numbers — an independent statistics site. Every figure is
+    sourced and dated; the full list is on the <a href="sources.html">Sources</a>
+    page and in <a href="../DOSSIER.md">DOSSIER.md</a>. Not affiliated with
+    BPS, the World Bank or any government.
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
